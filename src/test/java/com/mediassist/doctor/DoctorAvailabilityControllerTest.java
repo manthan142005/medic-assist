@@ -264,6 +264,7 @@ class DoctorAvailabilityControllerTest {
                     .doctor(doctorProfile1)
                     .dayOfWeek(DayOfWeek.WEDNESDAY)
                     .startTime(LocalTime.of(10, 0))
+                    
                     .endTime(LocalTime.of(14, 0))
                     .build());
 

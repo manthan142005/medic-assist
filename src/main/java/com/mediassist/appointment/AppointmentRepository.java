@@ -89,5 +89,7 @@ public interface AppointmentRepository extends JpaRepository<Appointment, Long> 
             @Param("appointmentDate") LocalDate appointmentDate,
             @Param("statuses") Collection<AppointmentStatus> statuses
     );
+
+    boolean existsByDoctorIdAndPatientId(Long doctorId, Long patientId);
 }
 
